@@ -1,0 +1,62 @@
+:root{
+  --bg:#f3f6fb;
+  --card:#ffffff;
+  --accent:#2b90ff;
+  --muted:#6b7280;
+}
+*{box-sizing:border-box}
+html,body,#root{height:100%}
+body{
+  margin:0;
+  font-family:Inter,system-ui,Segoe UI,Roboto,"Helvetica Neue",Arial;
+  background:linear-gradient(180deg,var(--bg),#e9f0ff);
+  color:#0f172a;
+}
+.container{
+  max-width:520px;
+  margin:48px auto;
+  padding:24px;
+}
+h1{margin:0 0 18px 0;font-weight:600}
+.search{
+  display:flex;gap:8px;margin-bottom:18px
+}
+.search input{
+  flex:1;padding:12px 14px;border-radius:10px;border:1px solid #dbe7ff;background:transparent;font-size:16px
+}
+.search button{
+  padding:0 18px;border-radius:10px;border:0;background:var(--accent);color:white;font-weight:600;cursor:pointer
+}
+.search button:active{transform:translateY(1px)}
+.unit-btn{
+  padding:0 14px!important;background:#e0e7ff!important;color:var(--accent)!important;font-weight:600!important
+}
+.unit-btn:hover{background:#c7d2f9}
+.result.hidden{display:none}
+.card{
+  background:var(--card);
+  padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(43,144,255,0.08);
+}
+.location{font-size:18px;font-weight:600}
+.row{display:flex;align-items:center;gap:16px;margin-top:12px}
+.icon-temp{display:flex;align-items:center;gap:12px}
+.icon{width:64px;height:64px}
+.temp{font-size:44px;font-weight:700}
+.desc{font-size:16px;color:var(--muted)}
+.meta{margin-top:12px;color:var(--muted);font-size:14px}
+.timestamp{margin-top:8px;color:#9ca3af;font-size:12px}
+.recent{margin-top:20px}
+.recent.hidden{display:none}
+.recent-label{margin:0 0 8px 0;font-size:13px;color:var(--muted)}
+.recent-list{display:flex;flex-wrap:wrap;gap:8px}
+.recent-btn{
+  padding:6px 12px;border-radius:6px;border:1px solid #dbe7ff;background:var(--card);color:var(--accent);cursor:pointer;font-size:13px
+}
+.recent-btn:hover{background:#f0f5ff}
+.message{margin-top:16px;color:#b91c1c}
+.foot{margin-top:22px;color:var(--muted);font-size:13px}
+@media (max-width:420px){
+  .temp{font-size:36px}
+  .icon{width:48px;height:48px}
+  .container{padding:16px;margin:28px auto}
+}

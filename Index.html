@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Simple Weather App</title>
+  <link rel="stylesheet" href="Style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Weather</h1>
+
+    <div class="search">
+      <input id="city-input" type="search" placeholder="Enter city name" aria-label="City name" />
+      <button id="search-btn">Search</button>
+      <button id="unit-toggle" class="unit-btn" title="Toggle Celsius/Fahrenheit">°C</button>
+    </div>
+
+    <section id="weather-result" class="result hidden" aria-live="polite">
+      <div class="card">
+        <div class="location" id="loc"></div>
+        <div class="row">
+          <div class="icon-temp">
+            <img id="weather-icon" class="icon" src="" alt="Weather icon" />
+            <div class="temp" id="temp"></div>
+          </div>
+          <div class="desc" id="desc"></div>
+        </div>
+        <div class="meta" id="meta"></div>
+        <div class="timestamp" id="timestamp"></div>
+      </div>
+    </section>
+
+    <div id="recent-searches" class="recent hidden">
+      <p class="recent-label">Recent:</p>
+      <div id="recent-list" class="recent-list"></div>
+    </div>
+
+    <div id="message" class="message"></div>
+
+    <footer class="foot">Powered by Open-Meteo (Free — no API key required)</footer>
+  </main>
+
+  <script src="Script.js"></script>
+</body>
+</html>

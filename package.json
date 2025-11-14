@@ -1,0 +1,15 @@
+{
+  "name": "weather-app-frontend",
+  "version": "1.0.0",
+  "description": "Static frontend for a simple weather app (uses OpenWeather API client-side)",
+  "main": "Index.html",
+  "scripts": {
+    "start": "npx serve . -p 8080",
+    "open": "npx serve . -p 8080 --single"
+  },
+  "keywords": ["weather", "openweather", "frontend"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {}
+}
